@@ -19,6 +19,11 @@ node_modules/
 *.zip
 *.bak
 
+# Livrable de téléchargement : seule l'archive est versionnée,
+# le dossier extrait reste local et régénérable.
+!/extractions/images-services.zip
+/extractions/images-services/
+
 # Liste de clés précédente (outils/extraire-i18n.js) — sert à
 # outils/reindexer-i18n.js pour retrouver les traductions après une
 # modification du HTML. Fichier de travail local, pas de version publiée.
